@@ -1,4 +1,102 @@
-User-agent: *
+user-agent: *
+Crawl-delay: 20
 Disallow: /wp-admin/
 Disallow: /wp-login.php
+Disallow: /api/
+
+User-agent: LinkupBot 
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: MJ12bot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: DotBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: AhrefsBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: Amazonbot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: Amzn-SearchBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: meta-externalagent
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: meta-externalads
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: meta-webindexer
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SemrushBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SiteAuditBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SemrushBot-BA
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SemrushBot-SI
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SemrushBot-SWA
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SplitSignalBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SemrushBot-OCOB
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SemrushBot-FT
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: RyteBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: SemrushBot-ESI
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: PetalBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: Applebot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: YandexCalendar
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: YandexMobileBot
+Crawl-delay: 20
+Disallow: /api/
+
+User-agent: GeneralRetrievalBot
+Crawl-delay: 20
+Disallow: /api/
 
